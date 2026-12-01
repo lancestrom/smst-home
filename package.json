@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "build": "bun run vite build",
+    "lint": "bun run eslint .",
+    "preview": "bun run vite preview"
   },
   "dependencies": {
     "react": "^19.3.1",
