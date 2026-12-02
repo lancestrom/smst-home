@@ -1,4 +1,5 @@
 import './App.css'
+import schoolLogo from './assets/integrated-school-management-logo.png'
 
 function App() {
   return (
@@ -8,11 +9,7 @@ function App() {
         <div className="container">
             <div className="brand-row">
                 <div className="brand-mark">
-                    <i className="bi bi-mortarboard-fill"></i>
-                </div>
-                <div>
-                    <div className="brand-name">SMST</div>
-                    <span className="brand-caption">Integrated School Platform</span>
+                    <img src={schoolLogo} alt="Sistem Manajemen Sekolah Terintegrasi" />
                 </div>
             </div>
 
